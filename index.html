@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? </title>
+    <!-- Modern Display Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Animated background particles -->
+    <div class="background-particles" id="particles-container"></div>
+
+    <!-- Canvas for Valentine Confetti -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <div class="container">
+        <!-- Main Claymorphic Card -->
+        <main class="card">
+            <!-- Dialogue Bubble -->
+            <div class="dialogue-bubble" id="dialogue">
+                <span class="dialogue-text" id="dialogue-content">Psst... I have a very important question for you!
+                    🥺</span>
+            </div>
+
+            <!-- Illustration Container -->
+            <div class="illustration-container">
+                <img src="assets/pleading.png" alt="Pleading Bear" id="main-image" class="illustration pulse-img">
+            </div>
+
+            <!-- Headline -->
+            <h1 class="headline" id="headline-text">Will you be my Valentine(bitch) made by pratysh btw </h1>
+
+            <!-- Interactive Buttons -->
+            <div class="btn-group" id="button-container">
+                <button class="btn btn-yes" id="btn-yes">
+                    <span class="btn-text">YES!</span>
+                    <span class="btn-glow"></span>
+                </button>
+                <button class="btn btn-no" id="btn-no">
+                    <span class="btn-text">No</span>
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
